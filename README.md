@@ -1,5 +1,9 @@
 # 💫 About Me:
-* 🔭 I'm currently working on: Improving my problem-solving skills and building Java projects to strengthen my fundamentals.<br><br>* 🤝 I'm looking to collaborate on: Java-based projects, beginner-friendly open source contributions, and problem-solving practice.<br><br>* 🆘 I'm looking for help with: Writing better optimized algorithms, system design basics, and improving code quality.<br><br>* 🌱 I'm currently learning: Data Structures and Algorithms in Java and working toward becoming a Full-Stack Developer.<br><br>* 💬 Ask me about: Java, DSA practice, problem-solving approaches, and my learning journey as a developer.<br><br>* ⚡ Fun fact: I enjoy solving coding problems because every problem feels like solving a small puzzle.<br>
+I am a passionate Java developer and Computer Science student with a strong interest in full-stack development, data structures & algorithms, and software engineering. I enjoy building scalable applications and continuously improving my problem-solving skills through hands-on projects and coding challenges.
+
+Currently, I am focused on mastering Java, Spring Boot, backend development, and modern web technologies while developing real-world projects. I am also actively learning system design concepts and deployment technologies to become a well-rounded full-stack developer.
+
+I enjoy solving algorithmic problems, exploring new technologies, and building efficient, user-friendly applications. My goal is to grow into a skilled software engineer capable of developing impactful and production-ready solutions.
 
 
 ## 🌐 Socials:
